@@ -1,38 +1,77 @@
-## Hi there 👋
+<div align="center">
 
+# Hi there, I'm Varshit Gude 👋
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:varshitg24@gmail.com) 
+**Computer Science Undergrad @ PES University | AI/ML, Full-Stack & Systems Engineering**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=VG776&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=VG776&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VG776&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Email](https://img.shields.io/badge/Email-varshitg24%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:varshitg24@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-VG776-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VG776)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=VG776&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=VG776&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
 
-<!--
-**VG776/VG776** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 AI, Machine Learning & Data Science
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**Amazon ML Challenge 2026**](https://github.com/VG776/amazon-ml-challenge) | Scalable multi-source business entity resolution across 26.4M records (`Macro F0.5 = 0.8066`) | `Python`, `DuckDB`, `LightGBM`, `Parquet` |
+| [**LendingClub Default & Profitability**](https://github.com/VG776/ML-Miniproject) | Credit default classification & Net Annualized Return (NAR) portfolio selection (+5.39% alpha) | `Python`, `scikit-learn`, `Random Forest`, `MLP` |
+| [**Energy Consumption Forecasting**](https://github.com/VG776/Energy-consumption-forecasting) | Temporal LightGBM forecasting with rolling-window seasonal backtesting | `Python`, `LightGBM`, `Pandas`, `Jupyter` |
+| [**Credit Card Fraud Detection**](https://github.com/VG776/CREDIT_CARD_FRAUD_DETECTION) | Fraud detection combining Gram-Schmidt QR decomposition, Eigenanalysis & ML with a Flask UI | `Python`, `NumPy`, `scikit-learn`, `Flask` |
 
-Here are some ideas to get you started:
+### 🌐 Full-Stack, FinTech & Healthcare
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**GigKavach**](https://github.com/VG776/GigKavach) | Zero-touch parametric income protection for gig delivery partners with live DCI scoring & UPI payouts | `FastAPI`, `React`, `XGBoost`, `Supabase`, `Redis`, `Twilio` |
+| [**Drug Interaction Risk Discovery**](https://github.com/VG776/drug-interaction-risk-discovery) | Dual-database clinical decision support uncovering multi-hop polypharmacy risks | `Next.js`, `TypeScript`, `PostgreSQL`, `Neo4j`, `Docker` |
+| [**MedNarrate**](https://github.com/VG776/MedNarrate) | AI-powered medical report analyzer with OCR & multi-language explanations | `React`, `TypeScript`, `Node.js`, `MongoDB`, `Gemini AI`, `Tesseract.js` |
+| [**SyncHealth**](https://github.com/VG776/SyncHealth) | Full-stack heart disease risk prediction powered by XGBoost & Voting Ensemble | `React`, `Flask`, `XGBoost`, `Docker` |
+| [**Campus Cafeteria**](https://github.com/VG776/WebTech) | Real-time campus cafeteria ordering & admin fulfillment dashboard | `MongoDB`, `Express`, `React`, `Node.js`, `Socket.IO` |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📱 Mobile & Accessibility
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**Health-Vault (Myra)**](https://github.com/VG776/Health-Vault) | Elderly-first health records, medicine reminders, voice commands & SOS mobile app | `Flutter`, `Dart`, `Firebase`, `ML Kit OCR`, `TTS/STT` |
+| [**ARound-Me**](https://github.com/VG776/ARound-Me) | Real-time YOLOv8 indoor obstacle detection with TTS & haptic guidance for visually impaired users | `Kotlin`, `Android`, `YOLOv8`, `TFLite` |
+
+### ⚙️ Systems & Networking
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**OS-Jackfruit**](https://github.com/VG776/OS-Jackfruit) | Lightweight Linux container runtime in C with a kernel-space memory monitor (`ioctl`) | `C`, `Linux Kernel Module`, `Namespaces`, `POSIX` |
+| [**PES-VCS**](https://github.com/VG776/PES1UG24CS518-PES-VCS) | Git-inspired version control system from scratch with SHA-256 content-addressable storage | `C`, `OpenSSL`, `Make` |
+| [**Reliable Group Notification**](https://github.com/VG776/reliable_group_notification) | Priority-aware reliable UDP group notification system with custom ACK/retransmission protocol | `Python`, `UDP Sockets`, `SSL/TLS` |
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![](https://github-readme-stats.vercel.app/api?username=VG776&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=VG776&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://nirzak-streak-stats.vercel.app/?user=VG776&theme=dark&hide_border=false)
+
+</div>
